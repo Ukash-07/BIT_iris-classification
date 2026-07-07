@@ -2,7 +2,7 @@
 
 ##  Overview
 
-This project is developed as part of the **CodeAlpha Data Science Internship**. The objective is to classify Iris flowers into different species based on their sepal and petal measurements using Machine Learning techniques.
+This project is developed as part of the **college project**. The objective is to classify Iris flowers into different species based on their sepal and petal measurements using Machine Learning techniques.
 
 The Iris dataset contains flower measurements and species information for three different classes of Iris flowers.
 
